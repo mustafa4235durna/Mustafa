@@ -1,0 +1,16 @@
+{
+  "firestore": {
+    "database": "ai-studio-android-mumukayd-4bf8208f-60f4-4605-848a-13eb111701dd",
+    "rules": "firestore.rules"
+  },
+  "emulators": {
+    "firestore": {
+      "host": "127.0.0.1",
+      "port": 8085
+    },
+    "ui": {
+      "enabled": false
+    },
+    "singleProjectMode": true
+  }
+}

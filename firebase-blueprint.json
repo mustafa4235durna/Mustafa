@@ -1,0 +1,83 @@
+{
+  "entities": {
+    "CloudRecording": {
+      "title": "CloudRecording",
+      "description": "Cloud-synced metadata, notes, favorite status, and AI summaries for a user's call recording. Audio files remain stored privately on-device.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the recording owner (immutable)"
+        },
+        "title": {
+          "type": "string",
+          "description": "Display title or caller name (1-120 chars)"
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Optional caller phone number or label (max 40 chars)"
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["INCOMING", "OUTGOING", "MANUAL"],
+          "description": "Call direction classification"
+        },
+        "durationMs": {
+          "type": "integer",
+          "description": "Audio duration in milliseconds (>= 0)"
+        },
+        "fileSizeBytes": {
+          "type": "integer",
+          "description": "On-device audio file size in bytes (>= 0)"
+        },
+        "recordedAtMs": {
+          "type": "integer",
+          "description": "Epoch millisecond timestamp when the recording was created on-device (>= 0)"
+        },
+        "favorite": {
+          "type": "boolean",
+          "description": "Whether the recording is starred as a favorite"
+        },
+        "notes": {
+          "type": "string",
+          "description": "User notes and saved Gemini AI call summaries (max 5000 chars)"
+        },
+        "audioSourceKey": {
+          "type": "string",
+          "description": "Audio source identifier used during capture (1-40 chars)"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when first synced to Firestore (immutable)"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last metadata update"
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "direction",
+        "durationMs",
+        "fileSizeBytes",
+        "recordedAtMs",
+        "favorite",
+        "notes",
+        "audioSourceKey",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/recordings/{recordingId}": {
+      "schema": {
+        "$ref": "#/entities/CloudRecording"
+      },
+      "description": "Private user-scoped call recording metadata, notes, favorites, and AI summaries."
+    }
+  }
+}

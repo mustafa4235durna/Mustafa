@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">Mumu Kaydedici</string>
+    <string name="app_tagline">Otomatik Arama Kaydedici</string>
+
+    <!-- Navigation -->
+    <string name="nav_recorder">Kaydedici</string>
+    <string name="nav_recordings">Kayıtlar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Status Badges -->
+    <string name="status_auto_ready">Arama Bekleniyor</string>
+    <string name="status_auto_paused">Otomatik Açılma Kapalı</string>
+    <string name="status_permissions_needed">İzin Gerekli</string>
+    <string name="status_recording_live">Kaydediliyor</string>
+    <string name="status_recording_paused">Duraklatıldı</string>
+    <string name="status_incoming_ringing">Gelen Arama Algılandı</string>
+
+    <!-- Call Directions -->
+    <string name="direction_incoming">Gelen Arama</string>
+    <string name="direction_outgoing">Giden Arama</string>
+    <string name="direction_manual">Manuel Kayıt</string>
+
+    <!-- Recorder Screen -->
+    <string name="recorder_idle_hint">Arama geldiğinde otomatik açılır ve kayda hazırdır</string>
+    <string name="recorder_start_manual">Hızlı Kayıt Başlat</string>
+    <string name="recorder_start_button">Kaydı Başlat</string>
+    <string name="recorder_stop">Kaydı Durdur</string>
+    <string name="recorder_pause">Duraklat</string>
+    <string name="recorder_resume">Devam Et</string>
+    <string name="recorder_list_section_title">Kayıt Listesi</string>
+    <string name="recorder_quick_controls_title">Otomatik Arama Kontrolleri</string>
+    <string name="recorder_auto_open_title">Arama Gelince Otomatik Aç</string>
+    <string name="recorder_auto_open_desc">Telefon çaldığında Mumu Kaydedici ekranı otomatik açılır</string>
+    <string name="recorder_auto_record_title">Gelen Aramayı Otomatik Kaydet</string>
+    <string name="recorder_auto_record_desc">Arama yanıtlandığında kayıt otomatik başlar, kapanınca kaydedilir</string>
+    <string name="recorder_latest_title">Son Kayıt</string>
+    <string name="recorder_view_all">Tümünü Gör</string>
+    <string name="recorder_incoming_banner_title">Gelen Arama Algılandı</string>
+    <string name="recorder_incoming_banner_body">Görüşme açıldığında kayıt otomatik başlayacak veya hemen başlatabilirsiniz.</string>
+    <string name="recorder_start_now">Şimdi Kaydet</string>
+    <string name="recorder_dismiss">Kapat</string>
+
+    <!-- Permissions -->
+    <string name="permission_banner_title">Otomatik Kayıt İçin İzinler Gerekli</string>
+    <string name="permission_banner_body">Gelen aramaları algılamak ve ses kaydı almak için mikrofon ve telefon durumu izinlerini onaylayın.</string>
+    <string name="permission_grant_button">İzinleri Onayla</string>
+    <string name="permission_settings_button">Ayarları Aç</string>
+    <string name="permission_mic_label">Mikrofon İzni</string>
+    <string name="permission_phone_label">Telefon Durumu İzni</string>
+    <string name="permission_notif_label">Bildirim İzni</string>
+    <string name="permission_granted">Verildi</string>
+    <string name="permission_denied">Eksik</string>
+
+    <!-- Recordings Screen -->
+    <string name="recordings_search_placeholder">Kayıt veya not ara…</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_incoming">Gelen</string>
+    <string name="filter_outgoing">Giden</string>
+    <string name="filter_manual">Manuel</string>
+    <string name="filter_favorites">Favoriler</string>
+    <string name="recordings_empty_title">Henüz ses kaydı yok</string>
+    <string name="recordings_empty_desc">Gelen aramalar otomatik kaydedildiğinde veya hızlı kayıt başlattığınızda tüm kayıtlarınız burada düzenli şekilde listelenir.</string>
+    <string name="recordings_filtered_empty_title">Eşleşen kayıt bulunamadı</string>
+    <string name="recordings_filtered_empty_desc">Arama terimini veya seçili filtreyi değiştirerek tekrar deneyin.</string>
+    <string name="recordings_count_format">%1$d kayıt • %2$s</string>
+
+    <!-- Player & Actions -->
+    <string name="action_play">Oynat</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_rewind_10">10 saniye geri</string>
+    <string name="action_forward_10">10 saniye ileri</string>
+    <string name="action_close_player">Oynatıcıyı kapat</string>
+    <string name="action_favorite">Favorilere ekle</string>
+    <string name="action_unfavorite">Favorilerden çıkar</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_more">Diğer işlemler</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_edit_title">Kaydı Düzenle</string>
+    <string name="dialog_edit_name_label">Kayıt Başlığı / Kişi Adı</string>
+    <string name="dialog_edit_notes_label">Görüşme Notları</string>
+    <string name="dialog_save">Kaydet</string>
+    <string name="dialog_cancel">İptal</string>
+    <string name="dialog_delete_title">Kaydı Sil</string>
+    <string name="dialog_delete_message">\"%1$s\" kaydı ve ses dosyası cihazınızdan kalıcı olarak silinecek. Devam etmek istiyor musunuz?</string>
+    <string name="dialog_delete_confirm">Kalıcı Olarak Sil</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_section_auto">Otomatik Arama Davranışı</string>
+    <string name="settings_auto_outgoing_title">Giden Aramaları Otomatik Kaydet</string>
+    <string name="settings_auto_outgoing_desc">Dışarıya arama yaptığınızda kayıt otomatik başlatılır</string>
+    <string name="settings_delay_title">Kayıt Başlangıç Gecikmesi</string>
+    <string name="settings_delay_desc">Çağrı bağlandıktan sonra ses hattının oturması için bekleme süresi</string>
+    <string name="settings_section_audio">Ses Kaynağı ve Kalite</string>
+    <string name="settings_audio_source_title">Ses Kaynağı</string>
+    <string name="settings_audio_quality_title">Ses Kalitesi (M4A / AAC)</string>
+    <string name="settings_section_storage">Depolama ve Temizlik</string>
+    <string name="settings_auto_delete_title">Eski Kayıtları Otomatik Temizle</string>
+    <string name="settings_auto_delete_desc">Favori olmayan eski kayıtları otomatik olarak siler</string>
+    <string name="settings_section_permissions">İzinler ve Uyumluluk</string>
+    <string name="settings_android_tip_title">Android Çağrı Kayıt İpucu</string>
+    <string name="settings_android_tip_body">Android 10 ve üzeri sürümlerde sistem gizlilik kısıtlamaları nedeniyle karşı tarafın sesinin daha net duyulması için görüşme sırasında hoparlör kullanılması önerilir. Kayıt alırken yerel yasalara uygun şekilde bilgilendirme yapmayı unutmayın.</string>
+
+    <!-- Audio Source & Quality Labels -->
+    <string name="source_voice_comm">Sesli Görüşme</string>
+    <string name="source_mic">Mikrofon</string>
+    <string name="source_voice_rec">Ses Tanıma</string>
+    <string name="quality_standard">Standart (64 kbps)</string>
+    <string name="quality_high">Yüksek (128 kbps)</string>
+    <string name="quality_studio">Stüdyo (192 kbps)</string>
+    <string name="cleanup_off">Kapalı</string>
+    <string name="cleanup_7d">7 Gün</string>
+    <string name="cleanup_30d">30 Gün</string>
+    <string name="cleanup_90d">90 Gün</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_recording_name">Aktif Çağrı Kaydı</string>
+    <string name="notif_channel_recording_desc">Mumu Kaydedici ses kaydı yaparken gösterilir</string>
+    <string name="notif_channel_incoming_name">Gelen Arama Uyarısı</string>
+    <string name="notif_channel_incoming_desc">Arama geldiğinde Mumu Kaydedici ekranını açmak için bildirim gösterir</string>
+    <string name="notif_recording_title">Mumu Kaydedici Aktif</string>
+    <string name="notif_recording_paused_title">Kayıt Duraklatıldı</string>
+    <string name="notif_recording_stop_action">Durdur</string>
+    <string name="notif_incoming_title">Gelen Arama Algılandı</string>
+    <string name="notif_incoming_body">Mumu Kaydedici açılıyor — kaydı yönetmek için dokunun</string>
+    <string name="notif_open_action">Kaydediciyi Aç</string>
+
+    <!-- Share & Errors -->
+    <string name="share_chooser_title">Ses Kaydını Paylaş</string>
+    <string name="error_recording_failed">Ses kaydı başlatılamadı. Mikrofon iznini kontrol edin.</string>
+    <string name="error_playback_failed">Ses dosyası oynatılamadı.</string>
+    <string name="toast_recording_saved">Kayıt güvenle kaydedildi</string>
+
+    <!-- AI Call Analysis -->
+    <string name="action_ai_analyze">Akıllı Özet</string>
+    <string name="ai_dialog_title">Akıllı Görüşme Özeti</string>
+    <string name="ai_analyzing_message">Ses kaydı çözümleniyor ve özetleniyor…</string>
+    <string name="ai_suggested_title_label">Önerilen Başlık</string>
+    <string name="ai_summary_label">Görüşme Özeti</string>
+    <string name="ai_action_items_label">Yapılacaklar ve Notlar</string>
+    <string name="ai_highlights_label">Öne Çıkan Detaylar</string>
+    <string name="ai_save_to_notes">Notlara ve Başlığa Kaydet</string>
+    <string name="ai_retry">Tekrar Dene</string>
+    <string name="ai_close">Kapat</string>
+    <string name="toast_ai_saved">Özet kaydın notlarına eklendi</string>
+
+    <!-- Firebase Auth & Cloud Sync -->
+    <string name="auth_subtitle">Arama kayıtlarınızı, notlarınızı ve akıllı özetlerinizi Google hesabınızla bulutta güvenle senkronize edin.</string>
+    <string name="auth_feature_sync_title">Güvenli Bulut Senkronizasyonu</string>
+    <string name="auth_feature_sync_desc">Kayıt başlıkları, favoriler ve görüşme notlarınız yalnızca sizin hesabınıza özel saklanır.</string>
+    <string name="auth_feature_recorder_title">Otomatik Arama Kaydı</string>
+    <string name="auth_feature_recorder_desc">Ses dosyaları cihazınızda gizli tutulur, tek dokunuşla dinlenir ve yönetilir.</string>
+    <string name="auth_feature_ai_title">Akıllı Görüşme Özeti</string>
+    <string name="auth_feature_ai_desc">Ses kayıtlarınızı saniyeler içinde özetleyip yapılacaklar listesini bulut notlarınıza kaydedin.</string>
+    <string name="auth_google_button">Google ile Giriş Yap</string>
+    <string name="auth_signing_in">Giriş yapılıyor…</string>
+    <string name="auth_checking_session">Oturum kontrol ediliyor…</string>
+    <string name="auth_privacy_note">Ses dosyaları cihazınızdan ayrılmaz; yalnızca kayıt bilgileri, favoriler ve notlar Firebase Firestore ile senkronize edilir.</string>
+    <string name="auth_error_unexpected_credential">Beklenmeyen kimlik bilgisi türü alındı.</string>
+    <string name="auth_error_invalid_token">Google oturum belirteci doğrulanamadı.</string>
+    <string name="auth_error_generic">Google ile giriş yapılamadı. Lütfen tekrar deneyin.</string>
+
+    <string name="settings_section_cloud">Bulut Hesabı ve Senkronizasyon</string>
+    <string name="settings_account_default_name">Google Hesabı</string>
+    <string name="settings_sync_now">Şimdi Senkronize Et</string>
+    <string name="settings_sign_out">Çıkış Yap</string>
+    <string name="cloud_status_syncing">Bulutla senkronize ediliyor…</string>
+    <string name="cloud_status_synced_count">Bulutla senkronize • %1$d kayıt</string>
+    <string name="cloud_sync_manual_success">Kayıt bilgileri bulutla senkronize edildi</string>
+    <string name="cloud_sync_error_generic">Bulut senkronizasyonu sırasında bir hata oluştu.</string>
+    <string name="cloud_audio_not_on_device">Bu kaydın ses dosyası bu cihazda bulunmuyor; yalnızca bulut notları görüntülendi.</string>
+</resources>

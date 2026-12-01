@@ -1,0 +1,6 @@
+{
+  "name": "Mumu Kaydedici",
+  "description": "Telefona arama geldiğinde otomatik açılan ve ses kayıtlarını düzenli şekilde saklayan çağrı kaydedici uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
